@@ -1,4 +1,4 @@
-# MAT Exam Data Analysis
+# MAT Data Analysis
 
 ## Overview
 
